@@ -18,7 +18,7 @@ Learning Azure hands-on as part of my AI Engineer upskilling roadmap.
 
 ## Progress
 - [x] Day 1 - Resource group management with Azure SDK
-- [ ] Day 2 - Blob Storage
-- [ ] Day 3 - Azure AI Search
-- [ ] Day 4 - Azure OpenAI
+- [x] Day 2 - Blob Storage
+- [x] Day 3 - Azure AI Search
+- [x] Day 4 - Azure OpenAI
 - [ ] Day 5 - RAG pipeline
