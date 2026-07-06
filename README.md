@@ -1,4 +1,3 @@
-```markdown
 # Azure Foundations
 
 Hands-on Azure learning as part of my AI Engineer upskilling roadmap — building toward senior AI Engineer and AI Solution Architect roles.
@@ -60,4 +59,3 @@ OPENAI_API_KEY=your-openai-api-key
 - DefaultAzureCredential handles local development auth via Azure CLI automatically
 - Azure AI Search requires a short delay after document upload before results appear
 - RAG grounding prevents hallucination — the model correctly refuses to answer questions not in the index
-```
